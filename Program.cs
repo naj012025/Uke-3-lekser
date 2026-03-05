@@ -64,6 +64,10 @@ class Program
                     
                 resultat = num1 / num2;
                 break;
+
+                default : 
+                Console.WriteLine("Try again! du glemte en +,-,/,* funksjon.");
+                break;
                     
         }
             //Under viser resultat og at den sjeker for y for og restarte.
